@@ -1,0 +1,220 @@
+/* Final FAQ section correction loaded after style.css */
+
+.faq-section{
+    position: relative !important;
+    min-height: 920px !important;
+    padding: 58px 0 110px !important;
+    background:
+    radial-gradient(circle at 82% 76%, rgba(255,84,31,0.22) 0, rgba(255,84,31,0.11) 24%, transparent 44%),
+    #000 !important;
+    overflow: hidden !important;
+}
+
+.faq-section::before{
+    display: none !important;
+}
+
+.faq-section::after{
+    right: -10% !important;
+    bottom: -5% !important;
+    width: 62% !important;
+    height: 40% !important;
+    background: radial-gradient(circle at 100% 100%, rgba(255,84,31,0.24), transparent 58%) !important;
+    z-index: 0 !important;
+}
+
+.faq-section .container{
+    position: relative !important;
+    z-index: 4 !important;
+    width: 90% !important;
+    max-width: 1200px !important;
+}
+
+.faq-ring{
+    position: absolute !important;
+    z-index: 2 !important;
+    pointer-events: none !important;
+}
+
+.faq-ring-left{
+    width: 94px !important;
+    height: 244px !important;
+    left: -48px !important;
+    top: 16px !important;
+    border: 13px solid #F7AF99 !important;
+    border-left: 0 !important;
+    border-radius: 0 120px 120px 0 !important;
+}
+
+.faq-ring-bottom{
+    width: 132px !important;
+    height: 134px !important;
+    left: -4px !important;
+    bottom: 230px !important;
+    border: 13px solid #FFFFFF !important;
+    border-left: 0 !important;
+    border-radius: 0 90px 90px 0 !important;
+}
+
+.faq-ring-right{
+    width: 98px !important;
+    height: 214px !important;
+    right: -50px !important;
+    top: 210px !important;
+    border: 13px solid var(--primary-color) !important;
+    border-right: 0 !important;
+    border-radius: 120px 0 0 120px !important;
+}
+
+.faq-heading{
+    max-width: 760px !important;
+    margin: 0 auto !important;
+}
+
+.faq-heading h2{
+    font-size: 54px !important;
+    line-height: 1.16 !important;
+    letter-spacing: 0 !important;
+}
+
+.faq-heading p{
+    max-width: 720px !important;
+    margin-top: 24px !important;
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+    color: #D0D0D0 !important;
+}
+
+.faq-list{
+    position: relative !important;
+    max-width: 980px !important;
+    margin: 78px auto 92px !important;
+    z-index: 3 !important;
+}
+
+.faq-list::before{
+    display: none !important;
+}
+
+.faq-item{
+    border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+.faq-item summary{
+    min-height: 74px !important;
+    font-size: 16px !important;
+    line-height: 1.3 !important;
+    font-weight: 400 !important;
+}
+
+.faq-item summary::after{
+    width: 8px !important;
+    height: 8px !important;
+}
+
+.faq-item p{
+    max-width: 820px !important;
+    padding: 0 60px 24px 0 !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    color: #A8A8A8 !important;
+}
+
+.final-cta{
+    max-width: 980px !important;
+    min-height: 216px !important;
+    margin: 0 auto !important;
+    padding: 36px 28px 34px !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(255,255,255,0.14) !important;
+    overflow: hidden !important;
+    background:
+    radial-gradient(circle at 48% 0%, rgba(255,255,255,0.42) 0, rgba(255,255,255,0.16) 16%, transparent 34%),
+    radial-gradient(circle at 78% 36%, rgba(255,84,31,0.26) 0, rgba(255,84,31,0.13) 36%, transparent 64%),
+    linear-gradient(90deg, #050505 0%, #070707 24%, rgba(48,18,12,0.94) 60%, rgba(92,31,20,0.9) 100%) !important;
+}
+
+.final-cta::before{
+    background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 42px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 50px) !important;
+    opacity: 0.42 !important;
+}
+
+.final-cta h2{
+    font-size: 64px !important;
+    line-height: 1.12 !important;
+    margin-bottom: 20px !important;
+}
+
+.final-cta p{
+    max-width: 760px !important;
+    margin: 0 auto 20px !important;
+    font-size: 20px !important;
+    line-height: 1.4 !important;
+    color: #D4D4D4 !important;
+}
+
+.final-cta .primary-btn{
+    min-width: 122px !important;
+    min-height: 30px !important;
+    padding: 8px 18px !important;
+    border-radius: 6px !important;
+    gap: 10px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}
+
+.final-cta .primary-btn img{
+    width: 14px !important;
+}
+
+@media(max-width: 768px){
+    .faq-section{
+        min-height: 860px !important;
+        padding-top: 64px !important;
+    }
+
+    .faq-heading h2{
+        font-size: 36px !important;
+    }
+
+    .faq-heading p{
+        font-size: 12px !important;
+    }
+
+    .faq-list{
+        max-width: 88% !important;
+    }
+
+    .faq-list::before{
+        width: 420px !important;
+        height: 520px !important;
+        left: 36% !important;
+        top: 70px !important;
+    }
+
+    .faq-item summary{
+        min-height: 58px !important;
+        font-size: 12px !important;
+    }
+
+    .faq-item p{
+        font-size: 11px !important;
+        padding-right: 28px !important;
+    }
+
+    .final-cta{
+        max-width: 88% !important;
+        min-height: 196px !important;
+        padding: 34px 20px 30px !important;
+    }
+
+    .final-cta h2{
+        font-size: 36px !important;
+    }
+
+    .final-cta p{
+        font-size: 14px !important;
+    }
+}
