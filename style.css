@@ -2245,6 +2245,426 @@ section{
     }
 }
 
+/* =========================
+   RESPONSIVE HARDENING
+========================= */
+
+html,
+body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container{
+    width: min(90%, var(--container-width));
+}
+
+.hero-content h1,
+.features-heading h2,
+.section-heading h2,
+.faq-heading h2,
+.final-cta h2{
+    overflow-wrap: anywhere;
+}
+
+@media(max-width: 1180px){
+    .hero{
+        min-height: auto;
+        padding: 150px 0 80px;
+    }
+
+    .hero-stats{
+        margin-top: 72px;
+    }
+
+    .pricing-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    .featured-plan{
+        min-height: 0;
+        margin: 0;
+    }
+
+    .pricing-grid .featured-plan{
+        grid-column: 1 / -1;
+        max-width: 560px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    .footer-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 992px){
+    section,
+    .features-section,
+    .stats-section{
+        padding: 84px 0;
+    }
+
+    .header{
+        position: relative;
+        padding: 18px 0;
+        background: #000;
+    }
+
+    .navbar{
+        gap: 24px;
+    }
+
+    .nav-links{
+        gap: 24px;
+    }
+
+    .hero{
+        padding: 70px 0 72px;
+        min-height: auto;
+    }
+
+    .hero-content h1{
+        font-size: clamp(44px, 7vw, 64px);
+    }
+
+    .hero-stats{
+        margin-top: 64px;
+    }
+
+    .features-top{
+        gap: 32px;
+        margin-bottom: 48px;
+    }
+
+    .features-heading h2,
+    .section-heading h2{
+        font-size: clamp(40px, 7vw, 56px);
+        letter-spacing: 0;
+    }
+
+    .features-icon img{
+        width: 96px;
+    }
+
+    .timeline-grid{
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 56px 28px;
+    }
+
+    .timeline-item{
+        width: auto;
+        min-width: 0;
+    }
+
+    .timeline-item:nth-child(2),
+    .timeline-item:nth-child(4){
+        margin-top: 0;
+    }
+}
+
+@media(max-width: 768px){
+    .container{
+        width: min(92%, var(--container-width));
+    }
+
+    section,
+    .features-section,
+    .stats-section,
+    .pricing-section,
+    .faq-section{
+        padding: 68px 0;
+    }
+
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .nav-links{
+        width: 100%;
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+    .header .primary-btn{
+        min-width: 112px;
+    }
+
+    .hero{
+        padding: 58px 0 60px;
+    }
+
+    .hero-badge{
+        width: 100%;
+        max-width: 360px;
+        justify-content: center;
+        gap: 12px;
+        padding: 10px 14px;
+    }
+
+    .badge-users img{
+        height: 34px;
+    }
+
+    .stars-img{
+        width: 78px;
+    }
+
+    .hero-content h1{
+        font-size: clamp(36px, 11vw, 46px);
+        line-height: 1.12;
+    }
+
+    .hero-content p,
+    .features-heading p,
+    .section-heading p{
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .hero-buttons{
+        width: 100%;
+        gap: 12px;
+    }
+
+    .hero-buttons .primary-btn,
+    .hero-buttons .secondary-btn{
+        width: min(100%, 280px);
+    }
+
+    .hero-stats{
+        margin-top: 48px;
+        grid-template-columns: 1fr;
+    }
+
+    .stat-box{
+        padding: 26px 18px;
+    }
+
+    .stat-box h3{
+        font-size: 38px;
+    }
+
+    .features-top{
+        margin-bottom: 36px;
+    }
+
+    .features-heading h2,
+    .section-heading h2,
+    .faq-heading h2{
+        font-size: clamp(34px, 10vw, 42px);
+    }
+
+    .features-icon{
+        display: none;
+    }
+
+    .features-grid{
+        gap: 18px;
+    }
+
+    .feature-card{
+        min-height: auto;
+        padding: 26px 22px 28px;
+    }
+
+    .feature-card p{
+        max-width: 100%;
+        padding-right: 52px;
+        font-size: 15px;
+    }
+
+    .feature-card h3{
+        position: static;
+        margin-top: 38px;
+        font-size: 26px;
+    }
+
+    .feature-arrow{
+        top: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .stats-top{
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+        margin-bottom: 54px;
+    }
+
+    .stats-description p{
+        font-size: clamp(22px, 7vw, 30px);
+        letter-spacing: 0;
+    }
+
+    .timeline-grid{
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .timeline-item h2{
+        font-size: 52px;
+    }
+
+    .timeline-item h4{
+        font-size: 20px;
+    }
+
+    .timeline-line img{
+        position: static;
+        transform: none;
+        height: 42px;
+        margin: 24px auto 0;
+    }
+
+    .stats-cta{
+        margin-top: 56px;
+        gap: 18px;
+    }
+
+    .pricing-grid{
+        grid-template-columns: 1fr;
+        max-width: 520px;
+    }
+
+    .pricing-grid .featured-plan{
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .plan-card{
+        padding: 28px 22px;
+    }
+
+    .plan-price{
+        flex-wrap: wrap;
+    }
+
+    .plan-divider{
+        width: calc(100% + 44px);
+        margin-left: -22px;
+        margin-right: -22px;
+    }
+
+    .faq-list{
+        width: 100%;
+        margin: 48px auto 56px;
+    }
+
+    .faq-item summary{
+        gap: 16px;
+        min-height: 64px;
+    }
+
+    .faq-item summary::after{
+        flex: 0 0 auto;
+    }
+
+    .faq-item p{
+        padding-right: 0;
+    }
+
+    .final-cta{
+        width: 100%;
+        padding: 34px 20px;
+    }
+
+    .footer-grid{
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+@media(max-width: 480px){
+    .container{
+        width: min(94%, var(--container-width));
+    }
+
+    .primary-btn,
+    .secondary-btn{
+        padding: 12px 20px;
+        border-radius: 10px;
+    }
+
+    .nav-links{
+        gap: 12px 16px;
+    }
+
+    .nav-links a{
+        font-size: 14px;
+    }
+
+    .hero-badge{
+        flex-direction: column;
+        border-radius: 24px;
+    }
+
+    .badge-content{
+        align-items: center;
+    }
+
+    .hero-content h1{
+        font-size: 34px;
+    }
+
+    .hero-content p{
+        margin: 22px auto;
+    }
+
+    .features-heading h2,
+    .section-heading h2,
+    .faq-heading h2{
+        font-size: 32px;
+    }
+
+    .feature-card p{
+        padding-right: 0;
+        margin-top: 52px;
+    }
+
+    .feature-card h3{
+        font-size: 24px;
+        margin-top: 28px;
+    }
+
+    .stats-description p{
+        font-size: 22px;
+    }
+
+    .timeline-item h2{
+        font-size: 46px;
+    }
+
+    .billing-toggle{
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .billing-toggle button{
+        flex: 1;
+        min-width: 0;
+    }
+
+    .plan-price strong{
+        font-size: 34px;
+    }
+
+    .final-cta h2{
+        font-size: 30px;
+    }
+
+    .footer{
+        padding: 54px 0 34px;
+    }
+}
+
 
 /* =========================
    EXACT FAQ SECTION MATCH
@@ -3074,5 +3494,89 @@ section{
 
     .final-cta h2{
         font-size: 34px;
+    }
+}
+
+/* Final responsive pass: keep late FAQ overrides from breaking mobile. */
+@media(max-width: 992px){
+    .faq-section{
+        min-height: auto !important;
+        padding: 72px 0 84px !important;
+    }
+
+    .faq-section .container{
+        width: 92% !important;
+        max-width: 760px !important;
+    }
+
+    .faq-heading h2{
+        font-size: clamp(38px, 6vw, 50px) !important;
+    }
+
+    .faq-list{
+        max-width: 100% !important;
+        margin: 56px auto 64px !important;
+    }
+
+    .final-cta{
+        max-width: 100% !important;
+    }
+
+    .final-cta h2{
+        font-size: clamp(34px, 6vw, 52px) !important;
+    }
+}
+
+@media(max-width: 768px){
+    .faq-section{
+        padding: 64px 0 72px !important;
+    }
+
+    .faq-ring{
+        opacity: 0.35 !important;
+    }
+
+    .faq-heading h2{
+        font-size: 36px !important;
+    }
+
+    .faq-heading p,
+    .faq-item p,
+    .final-cta p{
+        max-width: 100% !important;
+    }
+
+    .faq-item summary{
+        min-height: 62px !important;
+        gap: 16px !important;
+        font-size: 14px !important;
+    }
+
+    .faq-item p{
+        padding: 0 0 18px !important;
+        font-size: 13px !important;
+    }
+
+    .final-cta{
+        min-height: auto !important;
+        padding: 34px 20px 30px !important;
+    }
+
+    .final-cta h2{
+        font-size: 32px !important;
+    }
+}
+
+@media(max-width: 420px){
+    .faq-section .container{
+        width: 94% !important;
+    }
+
+    .faq-heading h2{
+        font-size: 30px !important;
+    }
+
+    .final-cta h2{
+        font-size: 28px !important;
     }
 }
